@@ -113,5 +113,5 @@ permalink_pinyin:
 ## Docs: https://hexo.io/docs/one-command-deployment
 deploy:
   type: git
-  repository: git@github.com:kaicmf/yntc.github.io.git
+  repository: git@github.com:xdmeng/yntc.github.io.git
   branch: master
