@@ -1,0 +1,5 @@
+---
+title: My New Post
+date: 2026-12-06 18:26:46
+tags:
+---
